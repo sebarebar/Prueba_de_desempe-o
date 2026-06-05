@@ -42,6 +42,8 @@
       "endHour": "11:00",
       "reason": "Daily Meeting",
       "status": "approved"
-    }
-  ]
+    } 
+  ],
+  
+  "wordspaces":[]
 }

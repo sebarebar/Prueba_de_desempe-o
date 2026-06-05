@@ -42,10 +42,15 @@ export default function homeView() {
                   Puedes visualizar todas las reservas.
                 </p>
 
-                <button
+                <button id="gestion"
                   class="mt-3 bg-blue-600 text-white px-4 py-2 rounded"
                 >
                   Gestionar Reservas
+                </button>
+                <button id="crear"
+                  class="mt-3 bg-blue-600 text-white px-4 py-2 rounded"
+                >
+                  Crear Reservas
                 </button>
 
               </section>
@@ -102,6 +107,9 @@ export default function homeView() {
               <p class="text-emerald-800">
                 Cargando reservas ...
               </p>
+
+              <div id="form-container" class="w-full text-center py-8 col-span-2">
+              </div>
             </div>
           </div>
 

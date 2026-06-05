@@ -7,6 +7,12 @@ const routes = {
   "/home": homeView,
 };
 
+const routeRole = {
+  "/home": "admin"
+};
+
+
+
 export const navigateTo = (path) => {
   history.pushState({}, "", path);
   router();
